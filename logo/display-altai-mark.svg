@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Display: Altai logo">
+  <title>Display: Altai</title>
+
+  <!-- tile -->
+  <rect width="512" height="512" rx="112" fill="#06080A"/>
+  <rect x="1" y="1" width="510" height="510" rx="111" fill="none" stroke="#3BFF9B" stroke-opacity="0.12" stroke-width="2"/>
+
+  <!-- neon halo (flat, no gradients) -->
+  <g fill="none" stroke-linejoin="miter" stroke-linecap="butt">
+    <g stroke="#3BFF9B" stroke-opacity="0.10" stroke-width="34">
+      <path d="M148 372 L184 264 L218 296 L274 152 L322 256 L364 372"/>
+      <path d="M274 152 V372"/>
+    </g>
+    <g stroke="#23E5FF" stroke-opacity="0.10" stroke-width="32">
+      <path d="M128 140 H112 L90 162 V234 L72 256 L90 278 V350 L112 372 H128"/>
+      <path d="M384 140 H400 L422 162 V234 L440 256 L422 278 V350 L400 372 H384"/>
+    </g>
+  </g>
+
+  <!-- braces -->
+  <g fill="none" stroke="#23E5FF" stroke-width="16" stroke-linejoin="miter" stroke-linecap="butt">
+    <path d="M128 140 H112 L90 162 V234 L72 256 L90 278 V350 L112 372 H128"/>
+    <path d="M384 140 H400 L422 162 V234 L440 256 L422 278 V350 L400 372 H384"/>
+  </g>
+
+  <!-- mountain ridge -->
+  <g fill="none" stroke="#3BFF9B" stroke-width="15" stroke-linejoin="miter" stroke-linecap="butt">
+    <path d="M148 372 L184 264 L218 296 L274 152 L322 256 L364 372"/>
+    <path d="M148 372 H364" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- interior facets -->
+  <g fill="none" stroke="#23E5FF" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M274 152 V372" stroke-width="9" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- summit node -->
+  <circle cx="274" cy="152" r="20" fill="#3BFF9B" fill-opacity="0.12"/>
+  <path d="M274 141 L285 152 L274 163 L263 152 Z" fill="#D8FFF0"/>
+</svg>

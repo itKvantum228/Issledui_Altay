@@ -1,0 +1,228 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Плавный переход навигации */
+}
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #0c0f0b;
+    color: #f0f0f0;
+    font-family: 'Manrope', sans-serif; /* Мягкий шрифт для текста */
+    line-height: 1.6;
+}
+
+/* Шрифты для заголовков и кнопок */
+h1, h2, h3, h4, .hello-title, .header p, .button {
+    font-family: 'Unbounded', sans-serif; /* Технологичный шрифт */
+    letter-spacing: -0.5px;
+    margin-top: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* --- ИСПОЛЬЗУЕТСЯ НА СТРАНИЦАХ "УЗНАТЬ" (dostr/) --- */
+/*.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px; 
+    background-color: #1c1f1c;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 1000px;
+    margin: 40px auto; 
+}
+*/
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    color: white;
+    border-bottom: 1px solid rgba(48, 54, 61, 0.5);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    
+    /* Эффект стекла */
+    background-color: rgba(20, 26, 20, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.logo-link {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.log {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.header nav a {
+    margin-left: 25px;
+    color: #8b949e;
+    transition: color 0.3s;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.header nav a:hover {
+    color: #02d47c; /* Фирменный зеленый */
+}
+
+
+.hello {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px 130px;
+    overflow: hidden;
+    
+    /* Сетка на фоне */
+    background-image: 
+        linear-gradient(rgba(2, 212, 124, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(2, 212, 124, 0.04) 1px, transparent 1px);
+    background-size: 50px 50px;
+    background-color: #0c0f0b;
+}
+
+
+.hello-title, .hello-subtitle {
+    position: relative;
+    z-index: 1; /* Текст поверх гор */
+}
+
+
+.hello-title {
+    font-size: 52px;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ffffff, #02d47c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #02d47c; /* Фолбэк для старых браузеров */
+}
+
+.hello-subtitle {
+    font-size: 18px;
+    color: #a0aab5; /* Мягкий серо-голубой для читаемости */
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+
+.main {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px 20px;
+    max-width: 1500px;
+    margin: 0 auto;
+    gap: 30px; /* Расстояние между карточками */
+}
+
+/* Карточка */
+.cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #1c1f1c;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    width: 300px;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.cont:hover {
+    transform: translateY(-5px);
+    border-color: #02d47c;
+    box-shadow: 0 10px 25px rgba(2, 212, 124, 0.1);
+}
+
+.vodopad {
+    border-radius: 8px;
+    margin: 10px 0 20px 0;
+    height: 200px;
+    width: 100%;
+    object-fit: cover; /* Чтобы фото не искажались */
+}
+
+.cont h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* --- КНОПКИ --- */
+.button {
+    display: block;
+    text-align: center;
+    padding: 12px 20px;
+    background-color: rgba(2, 212, 124, 0.05);
+    border: 1px solid rgba(2, 212, 124, 0.4);
+    color: #02d47c;
+    border-radius: 8px;
+    width: 100%;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.button:hover {
+    background-color: rgba(2, 212, 124, 0.15);
+    border-color: #02d47c;
+    box-shadow: 0 0 15px rgba(2, 212, 124, 0.2);
+    color: #ffffff;
+}
+
+/* --- О РЕСПУБЛИКЕ --- */
+.about {
+    background-color: #0a1209;
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 1px solid #1c1f1c;
+    border-bottom: 1px solid #1c1f1c;
+    margin-top: 40px;
+}
+
+.about h2 {
+    color: #02d47c;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 1000px;
+    margin: 0 auto;
+    color: #a0aab5;
+    line-height: 1.7;
+}
+
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: #555;
+    margin-top: auto; /* Прижимает футер к низу */
+    padding: 30px;
+    font-size: 14px;
+}  

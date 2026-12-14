@@ -1,0 +1,141 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.title {
+    font-size: 52px;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ffffff, #02d47c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #02d47c; 
+}
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #0c0f0b;
+    color: #f0f0f0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #1c1f1c;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 1000px;
+    margin:  0 auto;
+}
+
+p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+.button {
+    display: block;
+    text-align: center;
+    padding: 12px 20px;
+    background-color: rgba(2, 212, 124, 0.05);
+    border: 1px solid rgba(2, 212, 124, 0.4);
+    color: #02d47c;
+    border-radius: 8px;
+    width: 100%;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    width: 400px;
+}
+
+.button:hover {
+    background-color: rgba(2, 212, 124, 0.15);
+    border-color: #02d47c;
+    box-shadow: 0 0 15px rgba(2, 212, 124, 0.2);
+    color: #ffffff;
+}
+
+.cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #1c1f1c;
+    border-radius: 8px;
+    width: 300px;
+    margin: 12px;
+}
+
+.main {
+    display: flex;
+    flex-direction: row;
+    padding: 20px;   
+}
+
+.vodopad {
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 250px;
+    width: 320px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #141a14;
+    align-items: center;
+    padding: 10px 40px;
+    color: white;
+    border-bottom: 1px solid #30363d;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+.header a{
+    transition: color 0.3s;
+}
+
+.header a:hover {
+    color: #02d47c;
+}
+
+a {
+    margin: 18px;
+    text-decoration: none;
+    color: #00667d;
+}
+
+.hello {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #001705, #003d0d);
+}
+
+.hello-title {
+    font-size: 48px;
+}
+
+.hello-subtitle {
+    font-size: 18px;
+}
+
+.footer {
+    background-color: #0a1209;
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 1px solid #30363d;
+    border-bottom: 1px solid #30363d;
+}
+
+.image {
+    border-radius: 8px;
+    width: 850px;
+    height: 550px;
+}
