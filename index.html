@@ -13,16 +13,18 @@
         <!-- Подключение стилей -->
         <link rel="stylesheet" href="css/style.css">
     </head>
-    <body>
+    <body data-glass-source="#wallpaper">
+        
+        <script src="https://cdn.jsdelivr.net/gh/millkivey/liquid-glass@1/dist/liquid-glass.min.js"></script>
         <!--Шапка-->
         <header class="header">
             <!--Логотип-->
             <a href="index.html" class="logo-link">
                 <img src="logo/display-altai-mark.svg" alt="Логотип" class="log">
-                <span>Исследуй Алтай</span>
+                <span>Display: Altai</span>
             </a>
             <!--Навигация по сайту-->
-            <nav class="nav">
+            <nav class="nav" data-glass="tabs">
                 <a href="#places">Места</a>
                 <a href="#about">О Республике</a>
             </nav>
@@ -31,7 +33,7 @@
         <!--Приветствие-->
         <section class="hello">
             <h1 class="hello-title">Достопримечательности Республики Алтай</h1>
-            <p class="hello-subtitle">«Сибирь — страна великого будущего, Алтай — воплощение её красоты». Николай Рерих</p>
+            <p class="hello-subtitle">«Алтай — это не просто точка на карте, это живой дух природы и колыбель древних цивилизаций. Здесь, среди синих гор, шумных рек и <br>бескрайних кедровых лесов, воздух пропитан легендами, а время будто замедляет свой ход, возвращая человеку подлинную связь с землей». (По мотивам трудов Н. К. Рериха)</p>
         </section>
         
         <!--Карточки достопримечательностей-->
